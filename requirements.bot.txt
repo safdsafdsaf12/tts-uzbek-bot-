@@ -1,0 +1,6 @@
+aiogram==3.13.1
+edge-tts==7.2.8
+python-dotenv==1.0.1
+imageio-ffmpeg==0.6.0
+SQLAlchemy==2.0.50
+aiosqlite==0.22.1

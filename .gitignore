@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.venv-xtts/
+venv/
+.idea/
+.vscode/
+data/
+*.log
